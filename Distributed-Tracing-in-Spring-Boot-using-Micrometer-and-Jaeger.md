@@ -3,7 +3,7 @@ Distributed tracing is a method used to track and observe the flow of requests a
 It helps developers and system operators understand the end-to-end path of requests, identify bottlenecks, and diagnose performance issues in complex environments.
 
 # Key Concepts of Distributed Tracing
-**Trace:** A trace represents the entire journey of a single request as it travels through multiple services or systems. It consists of multiple "spans" that represent each segment of the journey.
+**Trace:** A trace represents the entire journey of a single request as it travels through multiple services. It consists of multiple "spans" that represent each segment of the journey.
 
 **Span:** A span is a single unit of work within a trace. For example, a span could represent a database query, an API call, or a task in a microservice. 
 
