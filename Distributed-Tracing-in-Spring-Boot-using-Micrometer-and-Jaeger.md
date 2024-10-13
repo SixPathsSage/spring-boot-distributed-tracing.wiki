@@ -22,7 +22,7 @@ Observability is the ability to get insights into the internal state of a system
 
 ## OpenTelemetry
 OpenTelemetry is an observability framework for cloud-native applications. OpenTelemetry provides a collection of APIs, SDKs, and tools to instrument, generate, collect, and export telemetry data (metrics, logs, and traces) 
-to help you analyze your software’s performance and behavior.
+to help you analyze your software’s performance and behaviour. The main reason to use OpenTelemetry is that it offers an open-source standard for implementing distributed telemetry
 
 ## Scope of this Session
 In this session, we are going to focus only on tracing using
@@ -32,7 +32,7 @@ In this session, we are going to focus only on tracing using
 
 ## Architecture
     
-![Architecture](https://github.com/user-attachments/assets/53b1f761-ad23-4af1-9351-af97cc1271d7)
+![Architecture](https://github.com/user-attachments/assets/3368260a-35af-4559-9eb8-170982ea6da9)
 
 ### References
 1. Source Code:  https://github.com/SixPathsSage/spring-boot-distributed-tracing
