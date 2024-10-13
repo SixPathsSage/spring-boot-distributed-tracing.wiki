@@ -15,7 +15,7 @@ Each span has:
 This ensures that as a request flows through different services, its trace ID and span information is maintained, allowing for proper tracking across the system.
 
 ## What is Observability?
-Observability is the ability to get insights into the internal state of a system by observing its external outputs. Observability helps teams understand how a system is behaving, to detect, investigate, and remediate the issues that happen in the system.
+Observability is the ability to get insights into the state of a system by observing its outputs. Observability helps teams understand how a system is behaving, to detect, investigate, and remediate the issues that happen in the system.
 
 ![Pillars of Observability drawio](https://github.com/user-attachments/assets/6d84ede2-86e0-4670-9203-fb378244d496)
 
